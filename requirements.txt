@@ -1,0 +1,23 @@
+fastapi>=0.95.0
+uvicorn[standard]>=0.22.0
+pydantic>=1.10.0
+python-multipart>=0.0.6
+pdfminer.six>=20221105
+ebooklib>=0.18
+lxml>=4.9.0
+regex
+pytest
+sqlalchemy>=1.4
+alembic
+jsonschema
+# tiktoken is optional; used for token accounting if available
+# For some environments you may need to install from proper sources
+tiktoken
+boto3
+
+# Celery and broker for distributed workers
+celery>=5.3.0
+redis>=4.5.0
+
+# Audio duration estimation for MP3 (optional, used by PollyTTSProvider)
+mutagen>=1.46.0
